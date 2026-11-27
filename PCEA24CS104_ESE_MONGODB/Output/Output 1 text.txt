@@ -1,0 +1,33 @@
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('6b09026d3b9298b702702ffb'),
+    '1': ObjectId('6b09026d3b9298b702702ffc'),
+    '2': ObjectId('6b09026d3b9298b702702ffd'),
+    '3': ObjectId('6b09026d3b9298b702702ffe')
+  }
+}
+
+[
+  { name: 'Ravi', address: { city: 'Chennai', pin: '600001' } },
+  { name: 'Kumar', address: { city: 'Chennai', pin: '600028' } }
+]
+
+[
+  { name: 'Ravi', borrowed: [ 'Python Basics', 'MongoDB Guide' ] },
+  { name: 'Sita', borrowed: [ 'MongoDB Guide' ] }
+]
+
+[ { name: 'Ravi' } ]
+
+[ { name: 'Kumar' } ]
+
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+2
